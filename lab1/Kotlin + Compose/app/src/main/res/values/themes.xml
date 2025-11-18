@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Lab1compose" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <style name="Theme.XML" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
